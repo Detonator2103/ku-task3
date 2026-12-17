@@ -1,0 +1,4 @@
+load_const,10,487
+read,6,12,2
+write,7,108,5
+sgn,3,13
